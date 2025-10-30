@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade 16/10</title>
+
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <section class="container">
+      <div class="azul"></div>
+      <div class="dados">
+        <h1>Cadastre-se como aluno</h1>
+
+        <p>Já tem cadastro? <a href="#">log in</a></p>
+
+        <h5>Dados Pessoais</h5>
+
+        <form action="" method="">
+          <input
+            type="text"
+            name="nome"
+            id="nome"
+            placeholder="Nome"
+            required
+          />
+
+          <input
+            type="number"
+            name="idade"
+            id="idade"
+            placeholder="idade"
+            required
+          />
+
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="email"
+            required
+          />
+
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Senha"
+            required
+          />
+
+          <input
+            type="tel"
+            name="tel"
+            id="tel"
+            placeholder="telefone"
+            required
+          />
+
+          <input type="radio" name="sexo" id="Feminino" />
+          <label for="Feminino">Feminino</label>
+          <input type="radio" name="sexo" id="Masculino" />
+          <label for="Masculino">Masculino</label>
+          <input type="radio" name="sexo" id="Outro" />
+          <label for="Outro">Outro</label>
+
+          <select name="country" id="country">
+            <option value="" disabled selected>Selecione um estado...</option>
+            <option value="São Paulo">São Paulo</option>
+            <option value="Rio de Janeiro">Rio de Janeiro</option>
+            <option value="Minas Gerais">Minas Gerais</option>
+            <option value="Amazonas">Amazonas</option>
+          </select>
+          <button class="button"><p>Cadastre-se</p></button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
